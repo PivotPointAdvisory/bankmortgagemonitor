@@ -1,0 +1,1264 @@
+{
+ "asOf": {
+  "label": "Nov 2026",
+  "updated": "2026-12-03"
+ },
+ "next": {
+  "gdp": "October data due Dec 23 (StatCan)",
+  "business": "Monthly, December results published at the end of the month",
+  "ft_emp": "November data due Dec 4 (StatCan)",
+  "unemp": "November data due Dec 4 (StatCan)",
+  "consumer": "Quarterly survey",
+  "hh_income": "Q4 expected around the end of February 2027 with quarterly GDP (not on the release calendar)"
+ },
+ "monthly": [
+  {
+   "month": "2015-01",
+   "gdp_real_millions": 1909565.0,
+   "full_time_employment_k": null,
+   "unemployment_rate": null,
+   "cfib_long_term_index": 63.5
+  },
+  {
+   "month": "2015-02",
+   "gdp_real_millions": 1906992.0,
+   "full_time_employment_k": 14412.9,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 59.1
+  },
+  {
+   "month": "2015-03",
+   "gdp_real_millions": 1905893.0,
+   "full_time_employment_k": 14431.1,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 61.3
+  },
+  {
+   "month": "2015-04",
+   "gdp_real_millions": 1905308.0,
+   "full_time_employment_k": 14424.4,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 60.4
+  },
+  {
+   "month": "2015-05",
+   "gdp_real_millions": 1904276.0,
+   "full_time_employment_k": 14442.9,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 60.9
+  },
+  {
+   "month": "2015-06",
+   "gdp_real_millions": 1909478.0,
+   "full_time_employment_k": 14501.6,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 59.9
+  },
+  {
+   "month": "2015-07",
+   "gdp_real_millions": 1914310.0,
+   "full_time_employment_k": 14521.0,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 58.2
+  },
+  {
+   "month": "2015-08",
+   "gdp_real_millions": 1918420.0,
+   "full_time_employment_k": 14538.8,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 56.9
+  },
+  {
+   "month": "2015-09",
+   "gdp_real_millions": 1910549.0,
+   "full_time_employment_k": 14486.8,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 55.4
+  },
+  {
+   "month": "2015-10",
+   "gdp_real_millions": 1912416.0,
+   "full_time_employment_k": 14513.4,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 59.1
+  },
+  {
+   "month": "2015-11",
+   "gdp_real_millions": 1917017.0,
+   "full_time_employment_k": 14539.0,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 58.9
+  },
+  {
+   "month": "2015-12",
+   "gdp_real_millions": 1919231.0,
+   "full_time_employment_k": 14482.7,
+   "unemployment_rate": 7.3,
+   "cfib_long_term_index": 55.6
+  },
+  {
+   "month": "2016-01",
+   "gdp_real_millions": 1930936.0,
+   "full_time_employment_k": 14481.6,
+   "unemployment_rate": 7.2,
+   "cfib_long_term_index": 54.7
+  },
+  {
+   "month": "2016-02",
+   "gdp_real_millions": 1925200.0,
+   "full_time_employment_k": 14466.9,
+   "unemployment_rate": 7.3,
+   "cfib_long_term_index": 54.5
+  },
+  {
+   "month": "2016-03",
+   "gdp_real_millions": 1917977.0,
+   "full_time_employment_k": 14487.5,
+   "unemployment_rate": 7.2,
+   "cfib_long_term_index": 52.4
+  },
+  {
+   "month": "2016-04",
+   "gdp_real_millions": 1922218.0,
+   "full_time_employment_k": 14464.8,
+   "unemployment_rate": 7.3,
+   "cfib_long_term_index": 59.1
+  },
+  {
+   "month": "2016-05",
+   "gdp_real_millions": 1911266.0,
+   "full_time_employment_k": 14519.6,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 58.2
+  },
+  {
+   "month": "2016-06",
+   "gdp_real_millions": 1920413.0,
+   "full_time_employment_k": 14499.4,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 60.1
+  },
+  {
+   "month": "2016-07",
+   "gdp_real_millions": 1931752.0,
+   "full_time_employment_k": 14472.3,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 57.6
+  },
+  {
+   "month": "2016-08",
+   "gdp_real_millions": 1936249.0,
+   "full_time_employment_k": 14530.7,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 59.8
+  },
+  {
+   "month": "2016-09",
+   "gdp_real_millions": 1941208.0,
+   "full_time_employment_k": 14525.6,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 58.9
+  },
+  {
+   "month": "2016-10",
+   "gdp_real_millions": 1940191.0,
+   "full_time_employment_k": 14490.3,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 58.1
+  },
+  {
+   "month": "2016-11",
+   "gdp_real_millions": 1947487.0,
+   "full_time_employment_k": 14511.1,
+   "unemployment_rate": 6.8,
+   "cfib_long_term_index": 59.8
+  },
+  {
+   "month": "2016-12",
+   "gdp_real_millions": 1952976.0,
+   "full_time_employment_k": 14558.2,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 60.9
+  },
+  {
+   "month": "2017-01",
+   "gdp_real_millions": 1962155.0,
+   "full_time_employment_k": 14581.5,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 60.4
+  },
+  {
+   "month": "2017-02",
+   "gdp_real_millions": 1969469.0,
+   "full_time_employment_k": 14669.4,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 62.9
+  },
+  {
+   "month": "2017-03",
+   "gdp_real_millions": 1977866.0,
+   "full_time_employment_k": 14677.2,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 63.0
+  },
+  {
+   "month": "2017-04",
+   "gdp_real_millions": 1987063.0,
+   "full_time_employment_k": 14711.4,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 65.2
+  },
+  {
+   "month": "2017-05",
+   "gdp_real_millions": 1991768.0,
+   "full_time_employment_k": 14765.6,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 66.5
+  },
+  {
+   "month": "2017-06",
+   "gdp_real_millions": 1996318.0,
+   "full_time_employment_k": 14805.8,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 60.7
+  },
+  {
+   "month": "2017-07",
+   "gdp_real_millions": 1995107.0,
+   "full_time_employment_k": 14878.6,
+   "unemployment_rate": 6.3,
+   "cfib_long_term_index": 60.6
+  },
+  {
+   "month": "2017-08",
+   "gdp_real_millions": 1993806.0,
+   "full_time_employment_k": 14802.6,
+   "unemployment_rate": 6.2,
+   "cfib_long_term_index": 59.8
+  },
+  {
+   "month": "2017-09",
+   "gdp_real_millions": 1999292.0,
+   "full_time_employment_k": 14920.4,
+   "unemployment_rate": 6.2,
+   "cfib_long_term_index": 56.6
+  },
+  {
+   "month": "2017-10",
+   "gdp_real_millions": 2000229.0,
+   "full_time_employment_k": 14940.2,
+   "unemployment_rate": 6.3,
+   "cfib_long_term_index": 57.2
+  },
+  {
+   "month": "2017-11",
+   "gdp_real_millions": 2010076.0,
+   "full_time_employment_k": 14991.0,
+   "unemployment_rate": 6.2,
+   "cfib_long_term_index": 59.6
+  },
+  {
+   "month": "2017-12",
+   "gdp_real_millions": 2015284.0,
+   "full_time_employment_k": 15007.8,
+   "unemployment_rate": 6.0,
+   "cfib_long_term_index": 59.7
+  },
+  {
+   "month": "2018-01",
+   "gdp_real_millions": 2021609.0,
+   "full_time_employment_k": 15067.7,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 63.0
+  },
+  {
+   "month": "2018-02",
+   "gdp_real_millions": 2031970.0,
+   "full_time_employment_k": 15032.6,
+   "unemployment_rate": 6.0,
+   "cfib_long_term_index": 61.9
+  },
+  {
+   "month": "2018-03",
+   "gdp_real_millions": 2039998.0,
+   "full_time_employment_k": 15118.7,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 60.7
+  },
+  {
+   "month": "2018-04",
+   "gdp_real_millions": 2039816.0,
+   "full_time_employment_k": 15161.9,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 56.7
+  },
+  {
+   "month": "2018-05",
+   "gdp_real_millions": 2046802.0,
+   "full_time_employment_k": 15115.3,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 62.7
+  },
+  {
+   "month": "2018-06",
+   "gdp_real_millions": 2049081.0,
+   "full_time_employment_k": 15142.6,
+   "unemployment_rate": 6.0,
+   "cfib_long_term_index": 62.4
+  },
+  {
+   "month": "2018-07",
+   "gdp_real_millions": 2053571.0,
+   "full_time_employment_k": 15191.0,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 56.5
+  },
+  {
+   "month": "2018-08",
+   "gdp_real_millions": 2055624.0,
+   "full_time_employment_k": 15199.2,
+   "unemployment_rate": 6.0,
+   "cfib_long_term_index": 61.6
+  },
+  {
+   "month": "2018-09",
+   "gdp_real_millions": 2059043.0,
+   "full_time_employment_k": 15197.5,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 61.5
+  },
+  {
+   "month": "2018-10",
+   "gdp_real_millions": 2063564.0,
+   "full_time_employment_k": 15254.1,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 60.4
+  },
+  {
+   "month": "2018-11",
+   "gdp_real_millions": 2060609.0,
+   "full_time_employment_k": 15289.6,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 61.4
+  },
+  {
+   "month": "2018-12",
+   "gdp_real_millions": 2063997.0,
+   "full_time_employment_k": 15300.3,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 53.6
+  },
+  {
+   "month": "2019-01",
+   "gdp_real_millions": 2067734.0,
+   "full_time_employment_k": 15281.4,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 56.5
+  },
+  {
+   "month": "2019-02",
+   "gdp_real_millions": 2061072.0,
+   "full_time_employment_k": 15339.1,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 59.1
+  },
+  {
+   "month": "2019-03",
+   "gdp_real_millions": 2072695.0,
+   "full_time_employment_k": 15345.2,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 56.1
+  },
+  {
+   "month": "2019-04",
+   "gdp_real_millions": 2085981.0,
+   "full_time_employment_k": 15410.3,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 56.9
+  },
+  {
+   "month": "2019-05",
+   "gdp_real_millions": 2092171.0,
+   "full_time_employment_k": 15433.9,
+   "unemployment_rate": 5.5,
+   "cfib_long_term_index": 59.7
+  },
+  {
+   "month": "2019-06",
+   "gdp_real_millions": 2095977.0,
+   "full_time_employment_k": 15462.4,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 61.6
+  },
+  {
+   "month": "2019-07",
+   "gdp_real_millions": 2097018.0,
+   "full_time_employment_k": 15465.2,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 57.8
+  },
+  {
+   "month": "2019-08",
+   "gdp_real_millions": 2097194.0,
+   "full_time_employment_k": 15513.8,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 60.5
+  },
+  {
+   "month": "2019-09",
+   "gdp_real_millions": 2098648.0,
+   "full_time_employment_k": 15534.5,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 59.3
+  },
+  {
+   "month": "2019-10",
+   "gdp_real_millions": 2100483.0,
+   "full_time_employment_k": 15503.3,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 59.9
+  },
+  {
+   "month": "2019-11",
+   "gdp_real_millions": 2100304.0,
+   "full_time_employment_k": 15470.4,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 56.0
+  },
+  {
+   "month": "2019-12",
+   "gdp_real_millions": 2110627.0,
+   "full_time_employment_k": 15556.6,
+   "unemployment_rate": 5.6,
+   "cfib_long_term_index": 55.4
+  },
+  {
+   "month": "2020-01",
+   "gdp_real_millions": 2111589.0,
+   "full_time_employment_k": 15578.3,
+   "unemployment_rate": 5.5,
+   "cfib_long_term_index": 55.2
+  },
+  {
+   "month": "2020-02",
+   "gdp_real_millions": 2116017.0,
+   "full_time_employment_k": 15607.0,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 60.4
+  },
+  {
+   "month": "2020-03",
+   "gdp_real_millions": 1956479.0,
+   "full_time_employment_k": 15076.9,
+   "unemployment_rate": 8.5,
+   "cfib_long_term_index": 40.3
+  },
+  {
+   "month": "2020-04",
+   "gdp_real_millions": 1747938.0,
+   "full_time_employment_k": 13612.9,
+   "unemployment_rate": 13.7,
+   "cfib_long_term_index": 42.05
+  },
+  {
+   "month": "2020-05",
+   "gdp_real_millions": 1828028.0,
+   "full_time_employment_k": 13870.2,
+   "unemployment_rate": 14.2,
+   "cfib_long_term_index": 52.85
+  },
+  {
+   "month": "2020-06",
+   "gdp_real_millions": 1936321.0,
+   "full_time_employment_k": 14459.3,
+   "unemployment_rate": 12.6,
+   "cfib_long_term_index": 54.7
+  },
+  {
+   "month": "2020-07",
+   "gdp_real_millions": 1986120.0,
+   "full_time_employment_k": 14580.9,
+   "unemployment_rate": 10.9,
+   "cfib_long_term_index": 61.1
+  },
+  {
+   "month": "2020-08",
+   "gdp_real_millions": 2005910.0,
+   "full_time_employment_k": 14714.9,
+   "unemployment_rate": 10.1,
+   "cfib_long_term_index": 59.2
+  },
+  {
+   "month": "2020-09",
+   "gdp_real_millions": 2024699.0,
+   "full_time_employment_k": 15079.5,
+   "unemployment_rate": 9.1,
+   "cfib_long_term_index": 59.1
+  },
+  {
+   "month": "2020-10",
+   "gdp_real_millions": 2037348.0,
+   "full_time_employment_k": 15062.3,
+   "unemployment_rate": 9.0,
+   "cfib_long_term_index": 53.3
+  },
+  {
+   "month": "2020-11",
+   "gdp_real_millions": 2051205.0,
+   "full_time_employment_k": 15189.6,
+   "unemployment_rate": 8.6,
+   "cfib_long_term_index": 55.6
+  },
+  {
+   "month": "2020-12",
+   "gdp_real_millions": 2056758.0,
+   "full_time_employment_k": 15217.5,
+   "unemployment_rate": 8.9,
+   "cfib_long_term_index": 58.2
+  },
+  {
+   "month": "2021-01",
+   "gdp_real_millions": 2068509.0,
+   "full_time_employment_k": 15205.6,
+   "unemployment_rate": 9.2,
+   "cfib_long_term_index": 58.6
+  },
+  {
+   "month": "2021-02",
+   "gdp_real_millions": 2071653.0,
+   "full_time_employment_k": 15298.9,
+   "unemployment_rate": 8.5,
+   "cfib_long_term_index": 62.5
+  },
+  {
+   "month": "2021-03",
+   "gdp_real_millions": 2093651.0,
+   "full_time_employment_k": 15454.3,
+   "unemployment_rate": 7.7,
+   "cfib_long_term_index": 68.3
+  },
+  {
+   "month": "2021-04",
+   "gdp_real_millions": 2072052.0,
+   "full_time_employment_k": 15372.5,
+   "unemployment_rate": 8.2,
+   "cfib_long_term_index": 63.2
+  },
+  {
+   "month": "2021-05",
+   "gdp_real_millions": 2067784.0,
+   "full_time_employment_k": 15337.7,
+   "unemployment_rate": 8.3,
+   "cfib_long_term_index": 66.2
+  },
+  {
+   "month": "2021-06",
+   "gdp_real_millions": 2087291.0,
+   "full_time_employment_k": 15384.3,
+   "unemployment_rate": 7.9,
+   "cfib_long_term_index": 70.2
+  },
+  {
+   "month": "2021-07",
+   "gdp_real_millions": 2101493.0,
+   "full_time_employment_k": 15441.1,
+   "unemployment_rate": 7.4,
+   "cfib_long_term_index": 69.4
+  },
+  {
+   "month": "2021-08",
+   "gdp_real_millions": 2119124.0,
+   "full_time_employment_k": 15507.5,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 67.2
+  },
+  {
+   "month": "2021-09",
+   "gdp_real_millions": 2129287.0,
+   "full_time_employment_k": 15692.0,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 57.8
+  },
+  {
+   "month": "2021-10",
+   "gdp_real_millions": 2147254.0,
+   "full_time_employment_k": 15728.7,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 60.5
+  },
+  {
+   "month": "2021-11",
+   "gdp_real_millions": 2157217.0,
+   "full_time_employment_k": 15801.1,
+   "unemployment_rate": 6.1,
+   "cfib_long_term_index": 62.1
+  },
+  {
+   "month": "2021-12",
+   "gdp_real_millions": 2166129.0,
+   "full_time_employment_k": 15920.8,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 62.2
+  },
+  {
+   "month": "2022-01",
+   "gdp_real_millions": 2160852.0,
+   "full_time_employment_k": 15870.3,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 54.7
+  },
+  {
+   "month": "2022-02",
+   "gdp_real_millions": 2184526.0,
+   "full_time_employment_k": 16030.5,
+   "unemployment_rate": 5.5,
+   "cfib_long_term_index": 62.7
+  },
+  {
+   "month": "2022-03",
+   "gdp_real_millions": 2196599.0,
+   "full_time_employment_k": 16037.3,
+   "unemployment_rate": 5.4,
+   "cfib_long_term_index": 65.2
+  },
+  {
+   "month": "2022-04",
+   "gdp_real_millions": 2197453.0,
+   "full_time_employment_k": 16084.2,
+   "unemployment_rate": 5.4,
+   "cfib_long_term_index": 64.9
+  },
+  {
+   "month": "2022-05",
+   "gdp_real_millions": 2202180.0,
+   "full_time_employment_k": 16210.3,
+   "unemployment_rate": 5.2,
+   "cfib_long_term_index": 61.6
+  },
+  {
+   "month": "2022-06",
+   "gdp_real_millions": 2211488.0,
+   "full_time_employment_k": 16212.3,
+   "unemployment_rate": 4.9,
+   "cfib_long_term_index": 59.4
+  },
+  {
+   "month": "2022-07",
+   "gdp_real_millions": 2214418.0,
+   "full_time_employment_k": 16246.6,
+   "unemployment_rate": 4.8,
+   "cfib_long_term_index": 52.7
+  },
+  {
+   "month": "2022-08",
+   "gdp_real_millions": 2221414.0,
+   "full_time_employment_k": 16217.1,
+   "unemployment_rate": 5.2,
+   "cfib_long_term_index": 53.5
+  },
+  {
+   "month": "2022-09",
+   "gdp_real_millions": 2225885.0,
+   "full_time_employment_k": 16212.3,
+   "unemployment_rate": 5.1,
+   "cfib_long_term_index": 52.4
+  },
+  {
+   "month": "2022-10",
+   "gdp_real_millions": 2223381.0,
+   "full_time_employment_k": 16269.8,
+   "unemployment_rate": 5.1,
+   "cfib_long_term_index": 51.2
+  },
+  {
+   "month": "2022-11",
+   "gdp_real_millions": 2222230.0,
+   "full_time_employment_k": 16345.9,
+   "unemployment_rate": 5.0,
+   "cfib_long_term_index": 50.0
+  },
+  {
+   "month": "2022-12",
+   "gdp_real_millions": 2215702.0,
+   "full_time_employment_k": 16426.8,
+   "unemployment_rate": 5.0,
+   "cfib_long_term_index": 50.9
+  },
+  {
+   "month": "2023-01",
+   "gdp_real_millions": 2237068.0,
+   "full_time_employment_k": 16515.0,
+   "unemployment_rate": 5.1,
+   "cfib_long_term_index": 51.2
+  },
+  {
+   "month": "2023-02",
+   "gdp_real_millions": 2244401.0,
+   "full_time_employment_k": 16557.0,
+   "unemployment_rate": 5.2,
+   "cfib_long_term_index": 51.8
+  },
+  {
+   "month": "2023-03",
+   "gdp_real_millions": 2251763.0,
+   "full_time_employment_k": 16624.5,
+   "unemployment_rate": 5.1,
+   "cfib_long_term_index": 55.4
+  },
+  {
+   "month": "2023-04",
+   "gdp_real_millions": 2251223.0,
+   "full_time_employment_k": 16604.5,
+   "unemployment_rate": 5.1,
+   "cfib_long_term_index": 55.7
+  },
+  {
+   "month": "2023-05",
+   "gdp_real_millions": 2253062.0,
+   "full_time_employment_k": 16600.5,
+   "unemployment_rate": 5.2,
+   "cfib_long_term_index": 56.2
+  },
+  {
+   "month": "2023-06",
+   "gdp_real_millions": 2251856.0,
+   "full_time_employment_k": 16718.6,
+   "unemployment_rate": 5.4,
+   "cfib_long_term_index": 54.0
+  },
+  {
+   "month": "2023-07",
+   "gdp_real_millions": 2253942.0,
+   "full_time_employment_k": 16732.1,
+   "unemployment_rate": 5.4,
+   "cfib_long_term_index": 54.4
+  },
+  {
+   "month": "2023-08",
+   "gdp_real_millions": 2254619.0,
+   "full_time_employment_k": 16803.8,
+   "unemployment_rate": 5.4,
+   "cfib_long_term_index": 54.6
+  },
+  {
+   "month": "2023-09",
+   "gdp_real_millions": 2254897.0,
+   "full_time_employment_k": 16794.8,
+   "unemployment_rate": 5.5,
+   "cfib_long_term_index": 48.8
+  },
+  {
+   "month": "2023-10",
+   "gdp_real_millions": 2256471.0,
+   "full_time_employment_k": 16822.9,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 47.1
+  },
+  {
+   "month": "2023-11",
+   "gdp_real_millions": 2261677.0,
+   "full_time_employment_k": 16846.2,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 45.4
+  },
+  {
+   "month": "2023-12",
+   "gdp_real_millions": 2258541.0,
+   "full_time_employment_k": 16849.2,
+   "unemployment_rate": 5.8,
+   "cfib_long_term_index": 47.3
+  },
+  {
+   "month": "2024-01",
+   "gdp_real_millions": 2268099.0,
+   "full_time_employment_k": 16824.9,
+   "unemployment_rate": 5.7,
+   "cfib_long_term_index": 48.8
+  },
+  {
+   "month": "2024-02",
+   "gdp_real_millions": 2281057.0,
+   "full_time_employment_k": 16897.9,
+   "unemployment_rate": 5.9,
+   "cfib_long_term_index": 55.1
+  },
+  {
+   "month": "2024-03",
+   "gdp_real_millions": 2280023.0,
+   "full_time_employment_k": 16918.7,
+   "unemployment_rate": 6.1,
+   "cfib_long_term_index": 52.9
+  },
+  {
+   "month": "2024-04",
+   "gdp_real_millions": 2288958.0,
+   "full_time_employment_k": 16924.1,
+   "unemployment_rate": 6.2,
+   "cfib_long_term_index": 47.7
+  },
+  {
+   "month": "2024-05",
+   "gdp_real_millions": 2290826.0,
+   "full_time_employment_k": 16898.0,
+   "unemployment_rate": 6.3,
+   "cfib_long_term_index": 56.6
+  },
+  {
+   "month": "2024-06",
+   "gdp_real_millions": 2296119.0,
+   "full_time_employment_k": 16921.7,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 56.0
+  },
+  {
+   "month": "2024-07",
+   "gdp_real_millions": 2301476.0,
+   "full_time_employment_k": 16996.0,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 55.5
+  },
+  {
+   "month": "2024-08",
+   "gdp_real_millions": 2307176.0,
+   "full_time_employment_k": 16949.8,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 56.9
+  },
+  {
+   "month": "2024-09",
+   "gdp_real_millions": 2315061.0,
+   "full_time_employment_k": 17046.4,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 55.1
+  },
+  {
+   "month": "2024-10",
+   "gdp_real_millions": 2324754.0,
+   "full_time_employment_k": 17050.4,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 55.8
+  },
+  {
+   "month": "2024-11",
+   "gdp_real_millions": 2321963.0,
+   "full_time_employment_k": 17112.2,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 59.8
+  },
+  {
+   "month": "2024-12",
+   "gdp_real_millions": 2327500.0,
+   "full_time_employment_k": 17152.1,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 56.5
+  },
+  {
+   "month": "2025-01",
+   "gdp_real_millions": 2343353.0,
+   "full_time_employment_k": 17176.1,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 54.5
+  },
+  {
+   "month": "2025-02",
+   "gdp_real_millions": 2343773.0,
+   "full_time_employment_k": 17156.3,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 47.3
+  },
+  {
+   "month": "2025-03",
+   "gdp_real_millions": 2344430.0,
+   "full_time_employment_k": 17110.8,
+   "unemployment_rate": 6.8,
+   "cfib_long_term_index": 25.5
+  },
+  {
+   "month": "2025-04",
+   "gdp_real_millions": 2342938.0,
+   "full_time_employment_k": 17120.7,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 34.7
+  },
+  {
+   "month": "2025-05",
+   "gdp_real_millions": 2337563.0,
+   "full_time_employment_k": 17174.5,
+   "unemployment_rate": 7.0,
+   "cfib_long_term_index": 40.1
+  },
+  {
+   "month": "2025-06",
+   "gdp_real_millions": 2335423.0,
+   "full_time_employment_k": 17191.8,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 47.5
+  },
+  {
+   "month": "2025-07",
+   "gdp_real_millions": 2347933.0,
+   "full_time_employment_k": 17155.9,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 51.5
+  },
+  {
+   "month": "2025-08",
+   "gdp_real_millions": 2345190.0,
+   "full_time_employment_k": 17152.7,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 48.3
+  },
+  {
+   "month": "2025-09",
+   "gdp_real_millions": 2351987.0,
+   "full_time_employment_k": 17255.3,
+   "unemployment_rate": 7.1,
+   "cfib_long_term_index": 50.3
+  },
+  {
+   "month": "2025-10",
+   "gdp_real_millions": 2346135.0,
+   "full_time_employment_k": 17233.2,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 46.7
+  },
+  {
+   "month": "2025-11",
+   "gdp_real_millions": 2348827.0,
+   "full_time_employment_k": 17228.3,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 55.8
+  },
+  {
+   "month": "2025-12",
+   "gdp_real_millions": 2350900.0,
+   "full_time_employment_k": 17279.7,
+   "unemployment_rate": 6.8,
+   "cfib_long_term_index": 59.9
+  },
+  {
+   "month": "2026-01",
+   "gdp_real_millions": 2351617.0,
+   "full_time_employment_k": 17324.6,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 59.3
+  },
+  {
+   "month": "2026-02",
+   "gdp_real_millions": 2356141.0,
+   "full_time_employment_k": 17216.2,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 65.3
+  },
+  {
+   "month": "2026-03",
+   "gdp_real_millions": 2353326.0,
+   "full_time_employment_k": 17215.1,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 55.7
+  },
+  {
+   "month": "2026-04",
+   "gdp_real_millions": 2368453.0,
+   "full_time_employment_k": 17168.4,
+   "unemployment_rate": 6.9,
+   "cfib_long_term_index": 58.0
+  },
+  {
+   "month": "2026-05",
+   "gdp_real_millions": 2378052.0,
+   "full_time_employment_k": 17322.4,
+   "unemployment_rate": 6.6,
+   "cfib_long_term_index": 46.3
+  },
+  {
+   "month": "2026-06",
+   "gdp_real_millions": 2389284.0,
+   "full_time_employment_k": 17323.0,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 50.1
+  },
+  {
+   "month": "2026-07",
+   "gdp_real_millions": 2389336.0,
+   "full_time_employment_k": 17361.6,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 58.6
+  },
+  {
+   "month": "2026-08",
+   "gdp_real_millions": 2390036.0,
+   "full_time_employment_k": 17325.7,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 57.7
+  },
+  {
+   "month": "2026-09",
+   "gdp_real_millions": 2383264.0,
+   "full_time_employment_k": 17290.3,
+   "unemployment_rate": 6.5,
+   "cfib_long_term_index": 48.5
+  },
+  {
+   "month": "2026-10",
+   "gdp_real_millions": null,
+   "full_time_employment_k": 17272.2,
+   "unemployment_rate": 6.7,
+   "cfib_long_term_index": 51.0
+  },
+  {
+   "month": "2026-11",
+   "gdp_real_millions": null,
+   "full_time_employment_k": null,
+   "unemployment_rate": null,
+   "cfib_long_term_index": 57.3
+  }
+ ],
+ "quarterly": [
+  {
+   "quarter_start": "2014-07",
+   "household_disposable_income_millions": 1091132.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2014-10",
+   "household_disposable_income_millions": 1094480.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2015-01",
+   "household_disposable_income_millions": 1117748.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2015-04",
+   "household_disposable_income_millions": 1127520.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2015-07",
+   "household_disposable_income_millions": 1136328.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2015-10",
+   "household_disposable_income_millions": 1137924.0,
+   "csce_indicator": null
+  },
+  {
+   "quarter_start": "2016-01",
+   "household_disposable_income_millions": 1107644.0,
+   "csce_indicator": 0.09
+  },
+  {
+   "quarter_start": "2016-04",
+   "household_disposable_income_millions": 1128120.0,
+   "csce_indicator": 0.74
+  },
+  {
+   "quarter_start": "2016-07",
+   "household_disposable_income_millions": 1141024.0,
+   "csce_indicator": 0.82
+  },
+  {
+   "quarter_start": "2016-10",
+   "household_disposable_income_millions": 1154244.0,
+   "csce_indicator": 0.46
+  },
+  {
+   "quarter_start": "2017-01",
+   "household_disposable_income_millions": 1158008.0,
+   "csce_indicator": 0.62
+  },
+  {
+   "quarter_start": "2017-04",
+   "household_disposable_income_millions": 1179116.0,
+   "csce_indicator": 0.64
+  },
+  {
+   "quarter_start": "2017-07",
+   "household_disposable_income_millions": 1203920.0,
+   "csce_indicator": 0.51
+  },
+  {
+   "quarter_start": "2017-10",
+   "household_disposable_income_millions": 1216424.0,
+   "csce_indicator": 0.66
+  },
+  {
+   "quarter_start": "2018-01",
+   "household_disposable_income_millions": 1215708.0,
+   "csce_indicator": 0.44
+  },
+  {
+   "quarter_start": "2018-04",
+   "household_disposable_income_millions": 1216444.0,
+   "csce_indicator": 0.25
+  },
+  {
+   "quarter_start": "2018-07",
+   "household_disposable_income_millions": 1222984.0,
+   "csce_indicator": 0.1
+  },
+  {
+   "quarter_start": "2018-10",
+   "household_disposable_income_millions": 1244536.0,
+   "csce_indicator": 0.3
+  },
+  {
+   "quarter_start": "2019-01",
+   "household_disposable_income_millions": 1251160.0,
+   "csce_indicator": 0.13
+  },
+  {
+   "quarter_start": "2019-04",
+   "household_disposable_income_millions": 1274800.0,
+   "csce_indicator": 0.29
+  },
+  {
+   "quarter_start": "2019-07",
+   "household_disposable_income_millions": 1287348.0,
+   "csce_indicator": 0.35
+  },
+  {
+   "quarter_start": "2019-10",
+   "household_disposable_income_millions": 1308140.0,
+   "csce_indicator": 0.31
+  },
+  {
+   "quarter_start": "2020-01",
+   "household_disposable_income_millions": 1323752.0,
+   "csce_indicator": 0.44
+  },
+  {
+   "quarter_start": "2020-04",
+   "household_disposable_income_millions": 1452184.0,
+   "csce_indicator": -0.92
+  },
+  {
+   "quarter_start": "2020-07",
+   "household_disposable_income_millions": 1393800.0,
+   "csce_indicator": -0.27
+  },
+  {
+   "quarter_start": "2020-10",
+   "household_disposable_income_millions": 1380908.0,
+   "csce_indicator": -0.31
+  },
+  {
+   "quarter_start": "2021-01",
+   "household_disposable_income_millions": 1432508.0,
+   "csce_indicator": 0.02
+  },
+  {
+   "quarter_start": "2021-04",
+   "household_disposable_income_millions": 1427532.0,
+   "csce_indicator": 0.13
+  },
+  {
+   "quarter_start": "2021-07",
+   "household_disposable_income_millions": 1438212.0,
+   "csce_indicator": 0.08
+  },
+  {
+   "quarter_start": "2021-10",
+   "household_disposable_income_millions": 1426848.0,
+   "csce_indicator": -0.12
+  },
+  {
+   "quarter_start": "2022-01",
+   "household_disposable_income_millions": 1465024.0,
+   "csce_indicator": -0.22
+  },
+  {
+   "quarter_start": "2022-04",
+   "household_disposable_income_millions": 1489856.0,
+   "csce_indicator": -0.59
+  },
+  {
+   "quarter_start": "2022-07",
+   "household_disposable_income_millions": 1503576.0,
+   "csce_indicator": -0.9
+  },
+  {
+   "quarter_start": "2022-10",
+   "household_disposable_income_millions": 1550904.0,
+   "csce_indicator": -1.18
+  },
+  {
+   "quarter_start": "2023-01",
+   "household_disposable_income_millions": 1538140.0,
+   "csce_indicator": -0.76
+  },
+  {
+   "quarter_start": "2023-04",
+   "household_disposable_income_millions": 1570624.0,
+   "csce_indicator": -0.54
+  },
+  {
+   "quarter_start": "2023-07",
+   "household_disposable_income_millions": 1611048.0,
+   "csce_indicator": -0.76
+  },
+  {
+   "quarter_start": "2023-10",
+   "household_disposable_income_millions": 1628176.0,
+   "csce_indicator": -1.15
+  },
+  {
+   "quarter_start": "2024-01",
+   "household_disposable_income_millions": 1648164.0,
+   "csce_indicator": -0.6
+  },
+  {
+   "quarter_start": "2024-04",
+   "household_disposable_income_millions": 1694288.0,
+   "csce_indicator": -0.73
+  },
+  {
+   "quarter_start": "2024-07",
+   "household_disposable_income_millions": 1735588.0,
+   "csce_indicator": -0.45
+  },
+  {
+   "quarter_start": "2024-10",
+   "household_disposable_income_millions": 1754104.0,
+   "csce_indicator": -0.36
+  },
+  {
+   "quarter_start": "2025-01",
+   "household_disposable_income_millions": 1776232.0,
+   "csce_indicator": -0.74
+  },
+  {
+   "quarter_start": "2025-04",
+   "household_disposable_income_millions": 1779512.0,
+   "csce_indicator": -1.07
+  },
+  {
+   "quarter_start": "2025-07",
+   "household_disposable_income_millions": 1797324.0,
+   "csce_indicator": -0.85
+  },
+  {
+   "quarter_start": "2025-10",
+   "household_disposable_income_millions": 1815892.0,
+   "csce_indicator": -1.0
+  },
+  {
+   "quarter_start": "2026-01",
+   "household_disposable_income_millions": 1828028.0,
+   "csce_indicator": -0.77
+  },
+  {
+   "quarter_start": "2026-04",
+   "household_disposable_income_millions": 1872696.0,
+   "csce_indicator": -0.76
+  },
+  {
+   "quarter_start": "2026-07",
+   "household_disposable_income_millions": 1878840.0,
+   "csce_indicator": -0.7
+  }
+ ]
+}

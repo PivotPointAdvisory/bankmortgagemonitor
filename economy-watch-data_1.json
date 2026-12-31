@@ -1,13 +1,13 @@
 {
  "asOf": {
-  "label": "Nov 2026",
-  "updated": "2026-12-03"
+  "label": "Dec 2026",
+  "updated": "2026-12-30"
  },
  "next": {
-  "gdp": "October data due Dec 23 (StatCan)",
-  "business": "Monthly, December results published at the end of the month",
-  "ft_emp": "November data due Dec 4 (StatCan)",
-  "unemp": "November data due Dec 4 (StatCan)",
+  "gdp": "November data due Jan 29, 2027 (StatCan)",
+  "business": "Monthly, January results expected in the second half of January 2027",
+  "ft_emp": "December data due Jan 8, 2027 (StatCan)",
+  "unemp": "December data due Jan 8, 2027 (StatCan)",
   "consumer": "Quarterly survey",
   "hh_income": "Q4 expected around the end of February 2027 with quarterly GDP (not on the release calendar)"
  },
@@ -938,70 +938,70 @@
   },
   {
    "month": "2026-01",
-   "gdp_real_millions": 2351617.0,
+   "gdp_real_millions": 2351971.0,
    "full_time_employment_k": 17324.6,
    "unemployment_rate": 6.5,
    "cfib_long_term_index": 59.3
   },
   {
    "month": "2026-02",
-   "gdp_real_millions": 2356141.0,
+   "gdp_real_millions": 2356634.0,
    "full_time_employment_k": 17216.2,
    "unemployment_rate": 6.7,
    "cfib_long_term_index": 65.3
   },
   {
    "month": "2026-03",
-   "gdp_real_millions": 2353326.0,
+   "gdp_real_millions": 2354247.0,
    "full_time_employment_k": 17215.1,
    "unemployment_rate": 6.7,
    "cfib_long_term_index": 55.7
   },
   {
    "month": "2026-04",
-   "gdp_real_millions": 2368453.0,
+   "gdp_real_millions": 2369515.0,
    "full_time_employment_k": 17168.4,
    "unemployment_rate": 6.9,
    "cfib_long_term_index": 58.0
   },
   {
    "month": "2026-05",
-   "gdp_real_millions": 2378052.0,
+   "gdp_real_millions": 2379491.0,
    "full_time_employment_k": 17322.4,
    "unemployment_rate": 6.6,
    "cfib_long_term_index": 46.3
   },
   {
    "month": "2026-06",
-   "gdp_real_millions": 2389284.0,
+   "gdp_real_millions": 2390465.0,
    "full_time_employment_k": 17323.0,
    "unemployment_rate": 6.5,
    "cfib_long_term_index": 50.1
   },
   {
    "month": "2026-07",
-   "gdp_real_millions": 2389336.0,
+   "gdp_real_millions": 2390201.0,
    "full_time_employment_k": 17361.6,
    "unemployment_rate": 6.4,
    "cfib_long_term_index": 58.6
   },
   {
    "month": "2026-08",
-   "gdp_real_millions": 2390036.0,
+   "gdp_real_millions": 2392608.0,
    "full_time_employment_k": 17325.7,
    "unemployment_rate": 6.4,
    "cfib_long_term_index": 57.7
   },
   {
    "month": "2026-09",
-   "gdp_real_millions": 2383264.0,
+   "gdp_real_millions": 2386072.0,
    "full_time_employment_k": 17290.3,
    "unemployment_rate": 6.5,
    "cfib_long_term_index": 48.5
   },
   {
    "month": "2026-10",
-   "gdp_real_millions": null,
+   "gdp_real_millions": 2390916.0,
    "full_time_employment_k": 17272.2,
    "unemployment_rate": 6.7,
    "cfib_long_term_index": 51.0
@@ -1009,9 +1009,16 @@
   {
    "month": "2026-11",
    "gdp_real_millions": null,
+   "full_time_employment_k": 17319.4,
+   "unemployment_rate": 6.4,
+   "cfib_long_term_index": 57.3
+  },
+  {
+   "month": "2026-12",
+   "gdp_real_millions": null,
    "full_time_employment_k": null,
    "unemployment_rate": null,
-   "cfib_long_term_index": 57.3
+   "cfib_long_term_index": 61.4
   }
  ],
  "quarterly": [
